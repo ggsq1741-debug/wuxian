@@ -27,7 +27,7 @@ Tabs.wj:Code({
  Tabs.wj:Button({
      Title = "可修改玩家金钱不确定因素？",
      Callback = function()
-       loadstring(game:HttpGet("https://raw.githubusercontent.com/ggsq1741-debug/wuxian/refs/heads/main/wuxianmqian.lua"))()
+       loadstring(game:HttpGet("https://raw.githubusercontent.com/ggsq1741-debug/wuxian/refs/heads/main/wuxianqian.lua"))()
      end
  })
  Tabs.wj:Button({
